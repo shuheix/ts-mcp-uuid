@@ -1,0 +1,22 @@
+{
+  "name": "ts-mcp-uuid",
+  "version": "1.0.0",
+  "description": "MCP server that generates UUIDs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/shuheix/ts-mcp-uuid.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shuheix/ts-mcp-uuid/issues"
+  },
+  "homepage": "https://github.com/shuheix/ts-mcp-uuid#readme"
+}
